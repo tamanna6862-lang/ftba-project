@@ -1,0 +1,18 @@
+{
+  "project": "FMCG Input Cost Index (INR) \u2014 4-Week Forecast & AI Revenue Defense Agent",
+  "tickers": {
+    "Crude_USD": "CL=F",
+    "Wheat_USD": "ZW=F",
+    "USD_INR": "INR=X",
+    "Britannia_INR": "BRITANNIA.NS"
+  },
+  "weights": {
+    "Crude": 0.5,
+    "Wheat": 0.5
+  },
+  "horizon": 4,
+  "backtest_origins": 20,
+  "trigger_pct": 4.0,
+  "material_cost_share": 0.6,
+  "index_coverage": 0.4
+}
